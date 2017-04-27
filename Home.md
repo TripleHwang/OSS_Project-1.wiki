@@ -3,7 +3,7 @@
 
 ## 2. Development Functions (Italic is uncompleted)
 
-1. **Memo card index**
+1. **https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Index**
 2. **Memo card**
 3. **Memo card text**
 4. **Memo card Image**
