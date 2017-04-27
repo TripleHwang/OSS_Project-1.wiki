@@ -1,9 +1,6 @@
 # OSS_Project1 Note App Development
 ### Computer Science & Engineering 2016003040 황한혁
 
-## 1. Menu view
-<img src="/initview.PNG">
-
 ## 2. Development Functions (Italic is uncompleted)
 
 1. **Memo card index**
