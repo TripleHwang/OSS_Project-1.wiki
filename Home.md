@@ -5,7 +5,7 @@
 
 1. [Memo Card Index](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Index "Memo Card Index")
 2. [Memo card](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-card)
-3. [Memo card text](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Text
+3. [Memo card text](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Text)
 4. [Memo card Image](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-card-Image)
 5. [sidebar](https://github.com/TripleHwang/OSS_Project-1/wiki/sidebar)
 6. [sidebar menu Button](https://github.com/TripleHwang/OSS_Project-1/wiki/sidebar-menu-Button)
