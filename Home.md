@@ -1,7 +1,7 @@
 # OSS_Project1 Note App Development
 ### Computer Science & Engineering 2016003040 황한혁
 
-## 2. Development Functions (Italic is uncompleted)
+## 1. Development Functions (Italic is uncompleted)
 
 1. [Memo Card Index](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Index "Memo Card Index")
 2. [Memo card](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-card)
@@ -22,3 +22,5 @@
 17. _Calander_
 18. _Save Memo With Image_
 19. _Mini Game_
+
+## 2. Planning Document
