@@ -39,3 +39,7 @@
 
 ## 3. Planning Document
 [Here](https://github.com/TripleHwang/OSS_Project-1/blob/master/2016004020_%ED%99%A9%ED%95%9C%ED%98%81_%EA%B8%B0%ED%9A%8D%EC%84%9C_%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C.docx)
+
+## 4. 제출 기념 푸념... 과 패키징
+패키징은 포기했습니다. 일렉트론은 교수님께 보낸 스샷처럼 아예 설치도 안되고 nw.js는 due가 다가오는 마당에 적용 방법이 감이 잡히질 않네요... 그래도 Read.md에 실행방법을 써놨으니 실행은 해 주...셨으면 좋겠습니다. 처음 프로젝트를 시작했을 때부터 엉성하게라도 어떻게든 끝맺음을 한 지금까지 재미있지 않았던 것이 없었고 고통스럽지 않았던 것이 없었네요. 너무 어려웠어요... 다음 게임 프로젝트는 좀 쉬워지길 간절히 바랍니다ㅠㅠㅠㅠ
+![](https://github.com/TripleHwang/OSS_Project-1/blob/master/Images/wellcome.PNG)살...려...줘...
