@@ -22,14 +22,14 @@
 
 ## 2. Used & Using tools
 
-# Using
+### Using
 1. MDL(Material Design Lite)
 2. pug
 3. node.js
 4. Koa
 5. mongoDB, mongoose
 
-# Used or Tried
+### Used or Tried
 1. html 
 2. React
 3. express
