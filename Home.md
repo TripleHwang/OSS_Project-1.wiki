@@ -6,20 +6,19 @@
 1. [Save Memo(Essential)](https://github.com/TripleHwang/OSS_Project-1/wiki/Save-Memo)
 2. [Show Memo Cards(Essential)](https://github.com/TripleHwang/OSS_Project-1/wiki/Show-Memo-Cards)
 3. [Show date of Saved Memo Cards(Essential)](https://github.com/TripleHwang/OSS_Project-1/wiki/Show-date-of-Saved-Memo-Cards)
-4. [Memo Card Index](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Index "Memo Card Index")
-5. [Memo card](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-card)
-6. [Memo card text](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Text)
-7. [Memo card Image](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-card-Image)
-8. [sidebar](https://github.com/TripleHwang/OSS_Project-1/wiki/sidebar)
-9. [sidebar menu Button](https://github.com/TripleHwang/OSS_Project-1/wiki/sidebar-menu-Button)
-10. [Read More Button](https://github.com/TripleHwang/OSS_Project-1/wiki/Read-More-Button)
-11. [Edit button](https://github.com/TripleHwang/OSS_Project-1/wiki/Edit-button)
-12. [Underbar](https://github.com/TripleHwang/OSS_Project-1/wiki/Underbar)
-13. [Heros of Storm Logo](https://github.com/TripleHwang/OSS_Project-1/wiki/Heros-of-Storm-Logo)
-14. [Share via SNS Button](https://github.com/TripleHwang/OSS_Project-1/wiki/Share-via-SNS-Button)
-15. [Show All Memo(Only Layout)](https://github.com/TripleHwang/OSS_Project-1/wiki/Show-All-Memo(Only-Layout))
-16. [Save Memo With Image](https://github.com/TripleHwang/OSS_Project-1/wiki/Save-Memo-With-Image)
-17. _Show Memo With Saved Image_
+4. [Memo card](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-card)
+5. [Memo card text](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Text)
+6. [Memo card Image](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-card-Image)
+7. [sidebar](https://github.com/TripleHwang/OSS_Project-1/wiki/sidebar)
+8. [sidebar menu Button](https://github.com/TripleHwang/OSS_Project-1/wiki/sidebar-menu-Button)
+9. [Read More Button](https://github.com/TripleHwang/OSS_Project-1/wiki/Read-More-Button)
+10. [Edit button](https://github.com/TripleHwang/OSS_Project-1/wiki/Edit-button)
+11. [Underbar](https://github.com/TripleHwang/OSS_Project-1/wiki/Underbar)
+12. [Heros of Storm Logo](https://github.com/TripleHwang/OSS_Project-1/wiki/Heros-of-Storm-Logo)
+13. [Share via SNS Button](https://github.com/TripleHwang/OSS_Project-1/wiki/Share-via-SNS-Button)
+14. [Show All Memo(Only Layout)](https://github.com/TripleHwang/OSS_Project-1/wiki/Show-All-Memo(Only-Layout))
+15. [Save Memo With Image](https://github.com/TripleHwang/OSS_Project-1/wiki/Save-Memo-With-Image)
+16. _Show Memo With Saved Image_
 17. _Edit Saved Memo_
 18. _Calander_
 19. _Mini Game_
