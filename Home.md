@@ -17,7 +17,7 @@
 12. [Underbar](https://github.com/TripleHwang/OSS_Project-1/wiki/Underbar)
 13. [Heros of Storm Logo](https://github.com/TripleHwang/OSS_Project-1/wiki/Heros-of-Storm-Logo)
 14. [Share via SNS Button](https://github.com/TripleHwang/OSS_Project-1/wiki/Share-via-SNS-Button)
-15. Show All Memo(Only Layout)
+15. [Show All Memo(Only Layout)]()
 16. Save Memo With Image
 17. _Show Memo With Saved Image_
 17. _Edit Saved Memo_
