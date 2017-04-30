@@ -1,7 +1,10 @@
-## 1. 적용 스크린샷
+## 1. 개요
+`DB에 저장된 작성 시간을 가져와서 Card에 표현해 줍니다.`
+
+## 2. 적용 스크린샷
 ![](https://github.com/TripleHwang/OSS_Project-1/blob/master/Images/card.PNG)
 
-## 2. 적용 코드
+## 3. 적용 코드
 
 1. Frontend
 
