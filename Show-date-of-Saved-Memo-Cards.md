@@ -11,6 +11,6 @@
 ![](https://github.com/TripleHwang/OSS_Project-1/blob/master/Images/savedindexpug.PNG)
 여기서 #{note.time}부분 참조
 
-2. Backend
+2. Backend/DB
 
 ![](https://github.com/TripleHwang/OSS_Project-1/blob/master/Images/carddb.PNG)
