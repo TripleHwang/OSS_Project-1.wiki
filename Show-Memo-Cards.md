@@ -1,7 +1,10 @@
-## 1. 적용 스크린샷
+## 1. 개요
+`저장된 메모들을 보여주는 기능입니다.`
+
+## 2. 적용 스크린샷
 ![](https://github.com/TripleHwang/OSS_Project-1/blob/master/Images/savedindex.PNG)
 
-## 2. 코드 스크린샷
+## 3. 코드 스크린샷
 
 1. Frontend
 
