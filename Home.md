@@ -1,10 +1,7 @@
 # OSS_Project1 Note App Development
 ### Computer Science & Engineering 2016003040 황한혁
 
-## 1. Initial View
-![initialview](/initview.PNG)
-
-## 2. Development Functions (Italic is uncompleted)
+## 1. Development Functions (Italic is uncompleted)
 
 1. Save Memo(Essential)
 2. Show Memo Cards(Essential)
@@ -44,11 +41,4 @@
 5. electron
 6. nw.js
 
-## 3. How to Use This App
-
-1. Download or Clone this Git. And Command `npm install`
-2. install MongoDB and launch that `mongod --dbpath c:\mongodb\data\db` dbpath location is free
-3. `npm start`
-4. Go to localhost:3000 and please enjoy my App
-
-## 4. Planning Document
+## 3. Planning Document
