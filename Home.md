@@ -42,3 +42,4 @@
 6. nw.js
 
 ## 3. Planning Document
+[Here](https://github.com/TripleHwang/OSS_Project-1/blob/master/2016004020_%ED%99%A9%ED%95%9C%ED%98%81_%EA%B8%B0%ED%9A%8D%EC%84%9C_%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C.docx)
