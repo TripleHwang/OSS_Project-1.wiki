@@ -3,7 +3,7 @@
 
 ## 1. Development Functions (Italic is uncompleted)
 
-1. Save Memo(Essential)
+1. [Save Memo(Essential)](https://github.com/TripleHwang/OSS_Project-1/wiki/Save-Memo)
 2. Show Memo Cards(Essential)
 3. Show date of Saved Memo Cards(Essential)
 4. [Memo Card Index](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Index "Memo Card Index")
