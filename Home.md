@@ -5,7 +5,7 @@
 
 1. [Save Memo(Essential)](https://github.com/TripleHwang/OSS_Project-1/wiki/Save-Memo)
 2. [Show Memo Cards(Essential)](https://github.com/TripleHwang/OSS_Project-1/wiki/Show-Memo-Cards)
-3. Show date of Saved Memo Cards(Essential)
+3. [Show date of Saved Memo Cards(Essential)](https://github.com/TripleHwang/OSS_Project-1/wiki/Show-date-of-Saved-Memo-Cards)
 4. [Memo Card Index](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Index "Memo Card Index")
 5. [Memo card](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-card)
 6. [Memo card text](https://github.com/TripleHwang/OSS_Project-1/wiki/Memo-Card-Text)
